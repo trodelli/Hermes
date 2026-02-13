@@ -1,0 +1,38 @@
+{
+  "configurations" : [
+    {
+      "id" : "1757C3AC-FC50-48BC-9090-50706835975D",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:Hermes.xcodeproj",
+      "identifier" : "714136592F38FE67007A9B0E",
+      "name" : "Hermes"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:Hermes.xcodeproj",
+        "identifier" : "714136682F38FE68007A9B0E",
+        "name" : "HermesTests"
+      }
+    },
+    {
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:Hermes.xcodeproj",
+        "identifier" : "714136722F38FE68007A9B0E",
+        "name" : "HermesUITests"
+      }
+    }
+  ],
+  "version" : 1
+}

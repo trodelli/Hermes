@@ -1,0 +1,2094 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "— %@" : {
+
+    },
+    "·" : {
+
+    },
+    "· Retry %lld" : {
+
+    },
+    "(%@)" : {
+
+    },
+    "%@ — via Hermes Intelligence" : {
+
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ (%@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ (%2$@)"
+          }
+        }
+      }
+    },
+    "%@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ content" : {
+
+    },
+    "%@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "%@, %@, %lld words" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@, %3$lld words"
+          }
+        }
+      }
+    },
+    "%@: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "%@%@, from %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@%2$@, from %3$@, %4$@"
+          }
+        }
+      }
+    },
+    "%lld" : {
+
+    },
+    "%lld articles" : {
+
+    },
+    "%lld item%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld item%2$@"
+          }
+        }
+      }
+    },
+    "%lld MB" : {
+
+    },
+    "%lld min read" : {
+
+    },
+    "%lld minute read" : {
+
+    },
+    "%lld tokens generated" : {
+
+    },
+    "%lld words" : {
+
+    },
+    "%lld–%lld words per summary" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld–%2$lld words per summary"
+          }
+        }
+      }
+    },
+    "%lld." : {
+
+    },
+    "•" : {
+
+    },
+    "© 2026 The Way, Inc." : {
+
+    },
+    "< 1 min read" : {
+
+    },
+    "|" : {
+
+    },
+    "☀️ Morning Brief" : {
+
+    },
+    "🌅 Evening Horizon" : {
+
+    },
+    "📊 Midday Update" : {
+
+    },
+    "$%@" : {
+
+    },
+    "50+ curated feeds — no API key required" : {
+
+    },
+    "About" : {
+
+    },
+    "accessibility.aiEnhanced" : {
+      "comment" : "Accessibility label for AI-enhanced content indicator",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Enhanced"
+          }
+        }
+      }
+    },
+    "accessibility.collapsed" : {
+      "comment" : "Accessibility value for collapsed state",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collapsed"
+          }
+        }
+      }
+    },
+    "accessibility.expandCard" : {
+      "comment" : "Accessibility hint for expandable cards",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Double tap to expand for more details"
+          }
+        }
+      }
+    },
+    "accessibility.expanded" : {
+      "comment" : "Accessibility value for expanded state",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expanded"
+          }
+        }
+      }
+    },
+    "accessibility.notSelected" : {
+      "comment" : "Accessibility value for not-selected state",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not selected"
+          }
+        }
+      }
+    },
+    "accessibility.saved" : {
+      "comment" : "Accessibility label for saved/bookmarked indicator",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saved"
+          }
+        }
+      }
+    },
+    "accessibility.selected" : {
+      "comment" : "Accessibility value for selected state",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selected"
+          }
+        }
+      }
+    },
+    "Actions performed while offline are queued and processed automatically when connectivity is restored." : {
+
+    },
+    "Active" : {
+
+    },
+    "Active and recent deals will appear here." : {
+
+    },
+    "Active Provider" : {
+
+    },
+    "Add" : {
+
+    },
+    "Add API keys to unlock features:" : {
+
+    },
+    "Add Key" : {
+
+    },
+    "Advanced" : {
+
+    },
+    "AI Analysis" : {
+
+    },
+    "AI enhanced" : {
+
+    },
+    "AI Provider" : {
+
+    },
+    "AI Providers" : {
+
+    },
+    "AI Usage (This Session)" : {
+
+    },
+    "AI-curated intelligence for executives\nwho shape the future of technology and business." : {
+
+    },
+    "AI-Powered Business Intelligence" : {
+
+    },
+    "All keys are encrypted and stored in the iOS Keychain. They never leave your device." : {
+
+    },
+    "All pending offline actions will be permanently removed. This cannot be undone." : {
+
+    },
+    "Allow notifications to receive Morning Briefs, Midday Updates, and Evening Horizons." : {
+
+    },
+    "Analysing deal implications…" : {
+
+    },
+    "Analysis unavailable" : {
+
+    },
+    "Analyzing with %@…" : {
+
+    },
+    "API Key" : {
+
+    },
+    "API Keys" : {
+
+    },
+    "API keys are encrypted and stored in the iOS Keychain. They never leave your device and are not included in backups." : {
+
+    },
+    "app.name" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hermes"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+
+    },
+    "articles.count" : {
+      "comment" : "Pluralized article count (e.g. '5 articles')",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld article"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld articles"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "arXiv" : {
+
+    },
+    "Author:" : {
+
+    },
+    "Automatic Fallback" : {
+
+    },
+    "Available Voices" : {
+
+    },
+    "Avg %lld items" : {
+
+    },
+    "Back" : {
+
+    },
+    "Basic Features" : {
+
+    },
+    "Breaking News Alerts" : {
+
+    },
+    "Breaking news alerts are delivered for major market movements, significant M&A, and regulatory actions affecting your industries." : {
+
+    },
+    "Build" : {
+
+    },
+    "Built-in" : {
+
+    },
+    "Built-in Sources" : {
+
+    },
+    "Cache" : {
+
+    },
+    "Cache Limit" : {
+
+    },
+    "Cache Management" : {
+
+    },
+    "Cache Size" : {
+
+    },
+    "Cached Articles" : {
+
+    },
+    "Cached articles are available for offline reading. Older articles are automatically removed when the cache limit is reached." : {
+
+    },
+    "Cached articles improve loading speed. Clearing removes stale data without affecting saved items." : {
+
+    },
+    "Cached articles will no longer be available offline. They will be re-cached on next refresh." : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Choose your AI provider and connect\nyour API key to unlock intelligence features." : {
+
+    },
+    "Claude (Anthropic)" : {
+
+    },
+    "Claude powers all AI features: summaries, enrichment, reports, and briefings." : {
+
+    },
+    "Clear" : {
+
+    },
+    "Clear Action Queue" : {
+
+    },
+    "Clear All" : {
+
+    },
+    "Clear all pending actions?" : {
+
+    },
+    "Clear Cache" : {
+
+    },
+    "Clear Offline Cache" : {
+
+    },
+    "Clear offline cache?" : {
+
+    },
+    "Clear Queue" : {
+
+    },
+    "Collapsed" : {
+
+    },
+    "Collection name" : {
+
+    },
+    "Collections" : {
+
+    },
+    "common.cancel" : {
+      "comment" : "Generic cancel action",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "common.delete" : {
+      "comment" : "Generic delete action",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
+          }
+        }
+      }
+    },
+    "common.error" : {
+      "comment" : "Generic error title",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error"
+          }
+        }
+      }
+    },
+    "common.loading" : {
+      "comment" : "Generic loading indicator text",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading..."
+          }
+        }
+      }
+    },
+    "common.retry" : {
+      "comment" : "Generic retry action",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retry"
+          }
+        }
+      }
+    },
+    "common.save" : {
+      "comment" : "Generic save action",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        }
+      }
+    },
+    "common.share" : {
+      "comment" : "Generic share action",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share"
+          }
+        }
+      }
+    },
+    "Complete onboarding to set up your profile." : {
+
+    },
+    "Configure" : {
+
+    },
+    "Configure API Key" : {
+
+    },
+    "Configured" : {
+
+    },
+    "Connect an AI provider in Settings to unlock intelligent analysis, key insights, and suggested actions." : {
+
+    },
+    "Connected" : {
+
+    },
+    "Content Depth" : {
+
+    },
+    "Content Preferences" : {
+
+    },
+    "Content will appear as articles are ingested." : {
+
+    },
+    "Continue" : {
+
+    },
+    "Continue (%lld selected)" : {
+
+    },
+    "Controls how frequently Hermes sends notifications." : {
+
+    },
+    "Controls the length and detail of AI-generated summaries and analysis." : {
+
+    },
+    "Copy Text" : {
+
+    },
+    "Cost estimates are approximate and based on published provider pricing." : {
+
+    },
+    "Create" : {
+
+    },
+    "Cross-Sector Themes" : {
+
+    },
+    "Current Tier" : {
+
+    },
+    "Dark" : {
+
+    },
+    "Data & Privacy" : {
+
+    },
+    "Data APIs expand content sources. Free APIs provide immediate access; paid APIs may require account setup. Contact support if you need to update them." : {
+
+    },
+    "Data Export" : {
+
+    },
+    "Data Service APIs" : {
+
+    },
+    "Data Services" : {
+
+    },
+    "Date" : {
+
+    },
+    "Deal Details" : {
+
+    },
+    "Default Speed" : {
+
+    },
+    "Delete" : {
+
+    },
+    "Delete Report" : {
+
+    },
+    "Depth" : {
+
+    },
+    "Deselected. Double tap to select." : {
+
+    },
+    "Developed by Moebius.ink & HSF Technologies" : {
+
+    },
+    "Disabled" : {
+
+    },
+    "Dismiss" : {
+
+    },
+    "Display Name" : {
+
+    },
+    "Done" : {
+
+    },
+    "Double tap to select." : {
+
+    },
+    "Double tap to use this topic" : {
+
+    },
+    "Double tap to view offline action queue" : {
+
+    },
+    "Edit Full Profile" : {
+
+    },
+    "Edit Profile" : {
+
+    },
+    "Enable Notifications" : {
+
+    },
+    "Enable notifications in System Settings to receive your daily intelligence briefings." : {
+
+    },
+    "Enable spoken summaries of your daily briefings." : {
+
+    },
+    "Enabled" : {
+
+    },
+    "End" : {
+
+    },
+    "Enhanced" : {
+
+    },
+    "Enter %@" : {
+
+    },
+    "Enter a topic above to generate your first executive intelligence report." : {
+
+    },
+    "Enter API key" : {
+
+    },
+    "Enter API Key" : {
+
+    },
+    "Enter Hermes" : {
+
+    },
+    "Enter the API key." : {
+
+    },
+    "Enter your %@ API key. It will be stored securely in the device Keychain." : {
+
+    },
+    "Enter your Anthropic API key. It will be stored securely in the device Keychain." : {
+
+    },
+    "Enter your name" : {
+
+    },
+    "Estimated Cost" : {
+
+    },
+    "Evening Horizon delivery time" : {
+
+    },
+    "Executive Intelligence" : {
+
+    },
+    "Executive Intelligence Report: %@" : {
+
+    },
+    "Expanded" : {
+
+    },
+    "Explore Further" : {
+
+    },
+    "Export My Data" : {
+
+    },
+    "Exports your profile, preferences, and saved articles as a JSON file." : {
+
+    },
+    "Featured article thumbnail for %@" : {
+
+    },
+    "Feed Health" : {
+
+    },
+    "Feed health data will appear after the first content refresh." : {
+
+    },
+    "Feeds that fail 5 times consecutively are auto-disabled. Tap Retry to re-enable." : {
+
+    },
+    "Filter" : {
+
+    },
+    "Free" : {
+
+    },
+    "Frequency" : {
+
+    },
+    "Generate Report" : {
+
+    },
+    "Generating analysis…" : {
+
+    },
+    "Generating Report" : {
+
+    },
+    "Generating report on \"%@\"..." : {
+
+    },
+    "Generation Failed" : {
+
+    },
+    "Get Key" : {
+
+    },
+    "Hermes" : {
+
+    },
+    "Hermes is generating an explanation…" : {
+
+    },
+    "Hermes learns from your reading patterns to improve recommendations." : {
+
+    },
+    "Hermes works without any API keys using RSS and arXiv feeds. Adding data service keys unlocks expanded content sources and market data." : {
+
+    },
+    "Hermes works without any API keys using RSS and arXiv feeds. Adding keys unlocks AI enrichment and expanded data sources." : {
+
+    },
+    "Hermes. Executive Intelligence. Tap to begin." : {
+
+    },
+    "High Contrast" : {
+
+    },
+    "Home" : {
+
+    },
+    "home.collections" : {
+      "comment" : "Section header for collections",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collections"
+          }
+        }
+      }
+    },
+    "home.featuredIntelligence" : {
+      "comment" : "Section header for featured intelligence card",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Featured Intelligence"
+          }
+        }
+      }
+    },
+    "home.goodMorning" : {
+      "comment" : "Morning greeting shown in the briefing banner",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Good Morning"
+          }
+        }
+      }
+    },
+    "home.listenButton" : {
+      "comment" : "Button label to listen to morning briefing",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen"
+          }
+        }
+      }
+    },
+    "home.marketSnapshot" : {
+      "comment" : "Section header for market snapshot",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Market Snapshot"
+          }
+        }
+      }
+    },
+    "home.morningBriefing" : {
+      "comment" : "Section title for the morning briefing banner",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Morning Briefing"
+          }
+        }
+      }
+    },
+    "home.onThisDay" : {
+      "comment" : "Section header for On This Day",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On This Day"
+          }
+        }
+      }
+    },
+    "home.topReads" : {
+      "comment" : "Section header for top reads",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Top Reads"
+          }
+        }
+      }
+    },
+    "home.trendSpotlight" : {
+      "comment" : "Section header for trend spotlight",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trend Spotlight"
+          }
+        }
+      }
+    },
+    "If the active provider fails, Hermes will automatically try other configured providers before showing an error." : {
+
+    },
+    "Industries" : {
+
+    },
+    "Input Tokens" : {
+
+    },
+    "Intelligence Depth" : {
+
+    },
+    "Intelligence Engine" : {
+
+    },
+    "iOS / iPadOS" : {
+
+    },
+    "Keep at least one area selected" : {
+
+    },
+    "Key Insight" : {
+
+    },
+    "Key Takeaways" : {
+
+    },
+    "Key Themes" : {
+
+    },
+    "Key verified successfully" : {
+
+    },
+    "Keychain Storage" : {
+
+    },
+    "Last Synced" : {
+
+    },
+    "Learn More" : {
+
+    },
+    "Legal" : {
+
+    },
+    "Less than 1 minute read" : {
+
+    },
+    "Light" : {
+
+    },
+    "Listen" : {
+
+    },
+    "Loading Hermes…" : {
+
+    },
+    "Loading taxonomy…" : {
+
+    },
+    "Made with ♡ by Moebius" : {
+
+    },
+    "Made with AI · Built in Marseille" : {
+
+    },
+    "Manage data source API keys and view your service tier." : {
+
+    },
+    "Management" : {
+
+    },
+    "Markets" : {
+
+    },
+    "markets.maDeals" : {
+      "comment" : "Segment label for M&A deals view",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "M&A Deals"
+          }
+        }
+      }
+    },
+    "markets.marketData" : {
+      "comment" : "Segment label for market data view",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Market Data"
+          }
+        }
+      }
+    },
+    "markets.title" : {
+      "comment" : "Navigation title for Markets tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markets"
+          }
+        }
+      }
+    },
+    "Maximum of 3 secondary interests reached." : {
+
+    },
+    "Midday Update delivery time" : {
+
+    },
+    "Model: %@" : {
+
+    },
+    "Modify Topic" : {
+
+    },
+    "Morning Brief delivery time" : {
+
+    },
+    "Morning Briefing" : {
+
+    },
+    "Morning Briefing: %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Morning Briefing: %1$@, %2$@"
+          }
+        }
+      }
+    },
+    "New Collection" : {
+
+    },
+    "News" : {
+
+    },
+    "news.feedEmpty" : {
+      "comment" : "Shown when no articles match the current filter",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No articles found"
+          }
+        }
+      }
+    },
+    "news.pullToRefresh" : {
+      "comment" : "Hint for pull to refresh gesture",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pull to refresh"
+          }
+        }
+      }
+    },
+    "No articles found" : {
+
+    },
+    "No articles found for \"%@\". Try different terms." : {
+
+    },
+    "No Articles Yet" : {
+
+    },
+    "No Items Yet" : {
+
+    },
+    "No Keys" : {
+
+    },
+    "No M&A deals" : {
+
+    },
+    "No market data" : {
+
+    },
+    "No pending actions" : {
+
+    },
+    "No Profile" : {
+
+    },
+    "No reports yet" : {
+
+    },
+    "No Results" : {
+
+    },
+    "No results for \"%@\"" : {
+
+    },
+    "No top reads yet" : {
+
+    },
+    "No trending topics yet" : {
+
+    },
+    "No trends found" : {
+
+    },
+    "No watched symbols" : {
+
+    },
+    "Not selected" : {
+
+    },
+    "Not Set" : {
+
+    },
+    "Notification frequency" : {
+
+    },
+    "Notification frequency tier" : {
+
+    },
+    "Notification Settings" : {
+
+    },
+    "Notification Tier" : {
+
+    },
+    "Notifications" : {
+
+    },
+    "Notifications are delivered daily at these times. Adjust to match your schedule." : {
+
+    },
+    "Notifications are delivered when you're most active" : {
+
+    },
+    "Notifications are disabled" : {
+
+    },
+    "Notifications are disabled. Enable in System Settings." : {
+
+    },
+    "Notifications are enabled" : {
+
+    },
+    "Notifications not configured" : {
+
+    },
+    "Notifications not yet configured" : {
+
+    },
+    "Offline" : {
+
+    },
+    "Offline Cache" : {
+
+    },
+    "Offline Queue" : {
+
+    },
+    "offline.actionsPending" : {
+      "comment" : "Count of pending offline actions (e.g. '3 actions pending')",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld action pending"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld actions pending"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "onboarding.continue" : {
+      "comment" : "Continue button used across onboarding steps",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue"
+          }
+        }
+      }
+    },
+    "onboarding.skip" : {
+      "comment" : "Skip button for optional onboarding steps",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip"
+          }
+        }
+      }
+    },
+    "onboarding.welcome.begin" : {
+      "comment" : "Button to begin onboarding",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Begin Setup"
+          }
+        }
+      }
+    },
+    "onboarding.welcome.tagline" : {
+      "comment" : "Welcome screen tagline",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your Executive Intelligence Platform"
+          }
+        }
+      }
+    },
+    "onboarding.welcome.title" : {
+      "comment" : "Welcome screen title",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to Hermes"
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+
+    },
+    "Open Source" : {
+
+    },
+    "Open Source Licenses" : {
+
+    },
+    "Optional" : {
+
+    },
+    "Paid" : {
+
+    },
+    "Paste your API key from your provider dashboard. It will be stored securely in the device Keychain." : {
+
+    },
+    "Paste your key here" : {
+
+    },
+    "Pause" : {
+
+    },
+    "Pending Actions" : {
+
+    },
+    "Permission" : {
+
+    },
+    "Personalization Data" : {
+
+    },
+    "Platform" : {
+
+    },
+    "Playback Speed" : {
+
+    },
+    "Podcast" : {
+
+    },
+    "Podcast Episode" : {
+
+    },
+    "Policy signals suggest a cautious approach to rate adjustments in the near term." : {
+
+    },
+    "Preparing your report..." : {
+
+    },
+    "Price" : {
+
+    },
+    "Price History" : {
+
+    },
+    "Price history unavailable" : {
+
+    },
+    "Primary AI Service" : {
+
+    },
+    "Privacy Policy" : {
+
+    },
+    "Profile" : {
+
+    },
+    "Provider Not Configured" : {
+
+    },
+    "Provider Status" : {
+
+    },
+    "Queued %@ ago" : {
+
+    },
+    "Queued Actions" : {
+
+    },
+    "Quiet Hours" : {
+
+    },
+    "Quiet hours end time" : {
+
+    },
+    "Quiet hours start time" : {
+
+    },
+    "Read Original Article" : {
+
+    },
+    "readingTime.minutes" : {
+      "comment" : "Reading time estimate (e.g. '5 min read')",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld min read"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld min read"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Recent Reports" : {
+
+    },
+    "Recommended" : {
+
+    },
+    "Reduce Motion" : {
+
+    },
+    "Refine" : {
+
+    },
+    "Refine your profile to improve AI-powered recommendations." : {
+
+    },
+    "Refresh My Profile" : {
+
+    },
+    "Refresh My Profile updates your content preferences based on your recent reading activity. This happens automatically every 12 hours. All data is stored locally on your device." : {
+
+    },
+    "Regenerate" : {
+
+    },
+    "Related Articles" : {
+
+    },
+    "Relevance: %@" : {
+
+    },
+    "Remove" : {
+
+    },
+    "Remove Key" : {
+
+    },
+    "Report" : {
+
+    },
+    "Report History" : {
+
+    },
+    "Report Preview" : {
+
+    },
+    "Report Topic" : {
+
+    },
+    "Reports" : {
+
+    },
+    "reports.generateButton" : {
+      "comment" : "Button to generate a report",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generate Report"
+          }
+        }
+      }
+    },
+    "reports.recentReports" : {
+      "comment" : "Section header for recent reports",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recent Reports"
+          }
+        }
+      }
+    },
+    "reports.suggestedTopics" : {
+      "comment" : "Section header for suggested report topics",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suggested Topics"
+          }
+        }
+      }
+    },
+    "reports.title" : {
+      "comment" : "Navigation title for Reports tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reports"
+          }
+        }
+      }
+    },
+    "reports.topicPlaceholder" : {
+      "comment" : "Placeholder text for report topic input",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enter a topic for your intelligence report..."
+          }
+        }
+      }
+    },
+    "Requires: %@" : {
+
+    },
+    "Research papers — no API key required" : {
+
+    },
+    "Reset" : {
+
+    },
+    "Reset Cost Tracking" : {
+
+    },
+    "Reset Personalization" : {
+
+    },
+    "Resets learned preferences and interaction signals. Your profile and API keys are preserved." : {
+
+    },
+    "Retry" : {
+
+    },
+    "RSS Feeds" : {
+
+    },
+    "Save" : {
+
+    },
+    "Save articles, trends, and reports\nto this collection." : {
+
+    },
+    "Save to Collection" : {
+
+    },
+    "Saved" : {
+
+    },
+    "Schedule" : {
+
+    },
+    "Search articles" : {
+
+    },
+    "Search companies, stocks, indexes..." : {
+
+    },
+    "Search trends" : {
+
+    },
+    "Section" : {
+
+    },
+    "See All" : {
+
+    },
+    "Select a voice for text-to-speech playback. Premium voices offer higher quality." : {
+
+    },
+    "Select and configure AI providers for intelligence features." : {
+
+    },
+    "Select your primary industry. This shapes\nevery insight Hermes delivers." : {
+
+    },
+    "Selected" : {
+
+    },
+    "Selected. Double tap to deselect." : {
+
+    },
+    "Set up your profile to configure preferences" : {
+
+    },
+    "Sets the default speed for all voice playback." : {
+
+    },
+    "Settings" : {
+
+    },
+    "Settings → AI Providers" : {
+
+    },
+    "settings.about" : {
+      "comment" : "Section header for about section",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
+          }
+        }
+      }
+    },
+    "settings.apiConfiguration" : {
+      "comment" : "Section header for API key configuration",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API Configuration"
+          }
+        }
+      }
+    },
+    "settings.appearance" : {
+      "comment" : "Section header for appearance settings",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appearance"
+          }
+        }
+      }
+    },
+    "settings.clearCache" : {
+      "comment" : "Button to clear cached data",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Cache"
+          }
+        }
+      }
+    },
+    "settings.contentPreferences" : {
+      "comment" : "Section header for content preferences",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Content Preferences"
+          }
+        }
+      }
+    },
+    "settings.dark" : {
+      "comment" : "Dark appearance option",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dark"
+          }
+        }
+      }
+    },
+    "settings.dataPrivacy" : {
+      "comment" : "Section header for data and privacy settings",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data & Privacy"
+          }
+        }
+      }
+    },
+    "settings.done" : {
+      "comment" : "Done button in settings toolbar",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        }
+      }
+    },
+    "settings.editProfile" : {
+      "comment" : "Navigation link to edit industry profile",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit Industry & Interests"
+          }
+        }
+      }
+    },
+    "settings.highContrast" : {
+      "comment" : "Toggle label for high contrast preference",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "High Contrast"
+          }
+        }
+      }
+    },
+    "settings.light" : {
+      "comment" : "Light appearance option",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light"
+          }
+        }
+      }
+    },
+    "settings.notifications" : {
+      "comment" : "Section header for notification settings",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notifications"
+          }
+        }
+      }
+    },
+    "settings.reduceMotion" : {
+      "comment" : "Toggle label for reduce motion preference",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reduce Motion"
+          }
+        }
+      }
+    },
+    "settings.resetPersonalization" : {
+      "comment" : "Button to reset learned preferences",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset Personalization"
+          }
+        }
+      }
+    },
+    "settings.system" : {
+      "comment" : "System appearance option",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System"
+          }
+        }
+      }
+    },
+    "settings.title" : {
+      "comment" : "Navigation title for Settings",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        }
+      }
+    },
+    "Share" : {
+
+    },
+    "Share Report" : {
+
+    },
+    "Silence notifications during specified hours" : {
+
+    },
+    "Skip" : {
+
+    },
+    "Skip for Now" : {
+
+    },
+    "Smart Timing" : {
+
+    },
+    "Smart Timing delivers notifications during your peak activity hours. Quiet Hours silences all notifications during the set period." : {
+
+    },
+    "Source:" : {
+
+    },
+    "Source: %@, %lld tier" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Source: %1$@, %2$lld tier"
+          }
+        }
+      }
+    },
+    "Speed" : {
+
+    },
+    "Stale Actions (> 24h)" : {
+
+    },
+    "Start" : {
+
+    },
+    "Status" : {
+
+    },
+    "Status unknown" : {
+
+    },
+    "Step %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Step %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Storage" : {
+
+    },
+    "Strategic Outlook" : {
+
+    },
+    "Suggested Actions" : {
+
+    },
+    "Suggested Reading" : {
+
+    },
+    "Suggested topic: %@" : {
+
+    },
+    "Suggested Topics" : {
+
+    },
+    "Sync Now" : {
+
+    },
+    "System" : {
+
+    },
+    "System follows your device's appearance setting." : {
+
+    },
+    "tab.home" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home"
+          }
+        }
+      }
+    },
+    "tab.markets" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markets"
+          }
+        }
+      }
+    },
+    "tab.news" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "News"
+          }
+        }
+      }
+    },
+    "tab.reports" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reports"
+          }
+        }
+      }
+    },
+    "tab.trends" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trends"
+          }
+        }
+      }
+    },
+    "Takeaways" : {
+
+    },
+    "Tap a company to add it to your watch list." : {
+
+    },
+    "Tap Enable Notifications to allow Hermes to send briefings" : {
+
+    },
+    "Tap Open Settings to change notification permissions" : {
+
+    },
+    "Tap to begin" : {
+
+    },
+    "Tap to collapse" : {
+
+    },
+    "Tap to expand and read more" : {
+
+    },
+    "Tap to expand briefing" : {
+
+    },
+    "Tap to retry analysis" : {
+
+    },
+    "Terms of Service" : {
+
+    },
+    "The active provider is used for all AI features. If it fails, Hermes will automatically try other configured providers." : {
+
+    },
+    "These sources work out of the box with no configuration needed." : {
+
+    },
+    "This report will be permanently deleted. This action cannot be undone." : {
+
+    },
+    "This report will cover:" : {
+
+    },
+    "This typically takes 20–40 seconds" : {
+
+    },
+    "This will clear learned preferences and article interaction signals. Your profile, industry selections, and API keys will be preserved." : {
+
+    },
+    "This will clear learned preferences and article signals. Your profile, industry, and API keys will be preserved." : {
+
+    },
+    "This will permanently remove all pending offline actions. This cannot be undone." : {
+
+    },
+    "This will remove cached articles older than 24 hours. Saved items and your profile will not be affected." : {
+
+    },
+    "This will remove cached articles older than 24 hours. Saved items will not be affected." : {
+
+    },
+    "Tier description: %@" : {
+
+    },
+    "Time Range" : {
+
+    },
+    "Toggle to receive breaking news notifications" : {
+
+    },
+    "Token counts reset when the app is closed. All AI processing uses the Claude API." : {
+
+    },
+    "Top Gainers" : {
+
+    },
+    "Top Losers" : {
+
+    },
+    "Total Requests" : {
+
+    },
+    "Trends" : {
+
+    },
+    "Trends will emerge as content is analyzed." : {
+
+    },
+    "trends.title" : {
+      "comment" : "Navigation title for Trends tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trends"
+          }
+        }
+      }
+    },
+    "Try adjusting your filters or check back later." : {
+
+    },
+    "Try switching categories or adjusting your search." : {
+
+    },
+    "Unable to Load" : {
+
+    },
+    "Unread" : {
+
+    },
+    "Unsave" : {
+
+    },
+    "Update Claude API Key" : {
+
+    },
+    "Update Key" : {
+
+    },
+    "Updating…" : {
+
+    },
+    "Usage & Cost" : {
+
+    },
+    "Validate" : {
+
+    },
+    "Validate Key" : {
+
+    },
+    "Validating key..." : {
+
+    },
+    "Version" : {
+
+    },
+    "View Full Analysis" : {
+
+    },
+    "View Queue Details" : {
+
+    },
+    "Voice & Audio" : {
+
+    },
+    "Voice Briefing" : {
+
+    },
+    "Voice Filter" : {
+
+    },
+    "What Each Delivers" : {
+
+    },
+    "What else do you monitor?\nOptional — you can add these later." : {
+
+    },
+    "What is this?" : {
+
+    },
+    "What would you like to explore?" : {
+
+    },
+    "Which areas of %@\ndo you follow most closely?" : {
+
+    },
+    "Why This Matters" : {
+
+    },
+    "You're Ready" : {
+
+    },
+    "Your Horizons" : {
+
+    },
+    "Your industry context shapes AI-powered intelligence and recommendations." : {
+
+    },
+    "Your Privacy Matters" : {
+
+    },
+    "Your World" : {
+
+    }
+  },
+  "version" : "1.0"
+}

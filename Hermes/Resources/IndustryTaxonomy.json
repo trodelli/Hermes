@@ -1,0 +1,3261 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-02-09T21:41:00.843754Z",
+  "minimumAppVersion": "1.0",
+  "sectors": [
+    {
+      "id": "technology",
+      "name": "Technology & Software",
+      "icon": "desktopcomputer",
+      "description": "AI/ML, enterprise SaaS, developer tools, cloud, cybersecurity",
+      "keywords": [
+        "artificial intelligence",
+        "machine learning",
+        "SaaS",
+        "cloud computing",
+        "cybersecurity",
+        "developer tools",
+        "software engineering"
+      ],
+      "displayOrder": 1,
+      "subSectors": [
+        {
+          "id": "tech-aiml",
+          "name": "AI/ML Infrastructure",
+          "description": "Artificial intelligence and machine learning platforms",
+          "keywords": [
+            "AI",
+            "machine learning",
+            "deep learning",
+            "neural networks",
+            "LLM"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "tech-saas",
+          "name": "Enterprise SaaS",
+          "description": "Software-as-a-service for business",
+          "keywords": [
+            "SaaS",
+            "enterprise software",
+            "B2B",
+            "CRM",
+            "ERP"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "tech-devtools",
+          "name": "Developer Tools",
+          "description": "Tools and platforms for software developers",
+          "keywords": [
+            "developer tools",
+            "IDE",
+            "DevOps",
+            "CI/CD",
+            "open source"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "tech-cloud",
+          "name": "Cloud Computing",
+          "description": "Cloud infrastructure and services",
+          "keywords": [
+            "cloud",
+            "AWS",
+            "Azure",
+            "GCP",
+            "infrastructure"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "tech-security",
+          "name": "Cybersecurity",
+          "description": "Security threats, solutions, and compliance",
+          "keywords": [
+            "cybersecurity",
+            "threat detection",
+            "zero trust",
+            "encryption",
+            "security"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "technology",
+          "science"
+        ],
+        "prioritizedSources": [
+          "TechCrunch",
+          "Ars Technica",
+          "The Verge",
+          "Hacker News"
+        ],
+        "keyTerms": [
+          "AI",
+          "machine learning",
+          "cloud computing",
+          "cybersecurity",
+          "SaaS",
+          "open source"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^IXIC",
+            "name": "NASDAQ Composite",
+            "relevanceNote": "Primary tech index"
+          },
+          {
+            "symbol": "^GSPC",
+            "name": "S&P 500",
+            "relevanceNote": "Broad market context"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "NVDA",
+            "name": "NVIDIA",
+            "relevanceNote": "AI chip leader"
+          },
+          {
+            "symbol": "MSFT",
+            "name": "Microsoft",
+            "relevanceNote": "Enterprise AI & cloud"
+          },
+          {
+            "symbol": "GOOGL",
+            "name": "Alphabet",
+            "relevanceNote": "AI research & cloud"
+          },
+          {
+            "symbol": "AMZN",
+            "name": "Amazon",
+            "relevanceNote": "AWS & AI services"
+          },
+          {
+            "symbol": "META",
+            "name": "Meta Platforms",
+            "relevanceNote": "AI research & social"
+          },
+          {
+            "symbol": "AAPL",
+            "name": "Apple",
+            "relevanceNote": "Consumer AI & devices"
+          },
+          {
+            "symbol": "CRM",
+            "name": "Salesforce",
+            "relevanceNote": "Enterprise AI"
+          },
+          {
+            "symbol": "SNOW",
+            "name": "Snowflake",
+            "relevanceNote": "Data infrastructure"
+          },
+          {
+            "symbol": "PLTR",
+            "name": "Palantir",
+            "relevanceNote": "AI analytics"
+          },
+          {
+            "symbol": "NOW",
+            "name": "ServiceNow",
+            "relevanceNote": "Enterprise automation"
+          }
+        ],
+        "relevantSectors": [
+          "technology",
+          "communication-services"
+        ],
+        "topicPriorities": {
+          "artificial intelligence": 0.9,
+          "cloud computing": 0.8,
+          "cybersecurity": 0.7,
+          "software engineering": 0.7,
+          "open source": 0.6
+        },
+        "arxivCategories": [
+          "cs.AI",
+          "cs.LG",
+          "cs.CL",
+          "cs.CV",
+          "cs.SE"
+        ],
+        "trendCategories": [
+          "technology",
+          "AI",
+          "startups"
+        ],
+        "suggestedNotificationTier": "active",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 3.0,
+          "maValuationThreshold": 1000
+        },
+        "industryContext": "A technology and software executive focused on AI/ML infrastructure, enterprise platforms, developer ecosystems, and competitive dynamics in the technology sector.",
+        "roleContextSuggestions": [
+          "CTO",
+          "VP Engineering",
+          "Chief AI Officer",
+          "Head of Product"
+        ],
+        "expertiseIndicators": [
+          "software architecture",
+          "AI/ML",
+          "cloud infrastructure",
+          "developer productivity"
+        ]
+      }
+    },
+    {
+      "id": "financial-services",
+      "name": "Financial Services & FinTech",
+      "icon": "banknote",
+      "description": "Banking, investment, insurance, payments, compliance",
+      "keywords": [
+        "banking",
+        "fintech",
+        "investment",
+        "payments",
+        "insurance",
+        "compliance",
+        "cryptocurrency"
+      ],
+      "displayOrder": 2,
+      "subSectors": [
+        {
+          "id": "fin-banking",
+          "name": "Banking",
+          "description": "Commercial and retail banking",
+          "keywords": [
+            "banking",
+            "deposits",
+            "lending",
+            "credit"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "fin-investment",
+          "name": "Investment Management",
+          "description": "Asset management and wealth advisory",
+          "keywords": [
+            "investment",
+            "wealth management",
+            "portfolio",
+            "hedge funds"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "fin-insurance",
+          "name": "Insurance",
+          "description": "Insurance products and InsurTech",
+          "keywords": [
+            "insurance",
+            "underwriting",
+            "claims",
+            "InsurTech"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "fin-payments",
+          "name": "Payments",
+          "description": "Payment processing and digital wallets",
+          "keywords": [
+            "payments",
+            "digital wallets",
+            "BNPL",
+            "processing"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "fin-compliance",
+          "name": "Risk & Compliance",
+          "description": "Regulatory compliance and risk management",
+          "keywords": [
+            "compliance",
+            "risk management",
+            "AML",
+            "KYC",
+            "regulation"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "business",
+          "technology"
+        ],
+        "prioritizedSources": [
+          "Financial Times",
+          "Bloomberg",
+          "Wall Street Journal",
+          "Reuters"
+        ],
+        "keyTerms": [
+          "fintech",
+          "banking",
+          "payments",
+          "cryptocurrency",
+          "regulation",
+          "risk management"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^GSPC",
+            "name": "S&P 500",
+            "relevanceNote": "Broad market benchmark"
+          },
+          {
+            "symbol": "^DJI",
+            "name": "Dow Jones Industrial",
+            "relevanceNote": "Blue-chip indicator"
+          },
+          {
+            "symbol": "XLF",
+            "name": "Financial Select SPDR",
+            "relevanceNote": "Financial sector"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "JPM",
+            "name": "JPMorgan Chase",
+            "relevanceNote": "Banking & AI investment"
+          },
+          {
+            "symbol": "GS",
+            "name": "Goldman Sachs",
+            "relevanceNote": "Investment banking & tech"
+          },
+          {
+            "symbol": "V",
+            "name": "Visa",
+            "relevanceNote": "Payments infrastructure"
+          },
+          {
+            "symbol": "MA",
+            "name": "Mastercard",
+            "relevanceNote": "Payments & fraud AI"
+          },
+          {
+            "symbol": "SQ",
+            "name": "Block",
+            "relevanceNote": "FinTech payments"
+          },
+          {
+            "symbol": "PYPL",
+            "name": "PayPal",
+            "relevanceNote": "Digital payments"
+          },
+          {
+            "symbol": "COIN",
+            "name": "Coinbase",
+            "relevanceNote": "Crypto exchange"
+          },
+          {
+            "symbol": "SOFI",
+            "name": "SoFi",
+            "relevanceNote": "Digital banking"
+          },
+          {
+            "symbol": "AFRM",
+            "name": "Affirm",
+            "relevanceNote": "BNPL & lending"
+          },
+          {
+            "symbol": "BLK",
+            "name": "BlackRock",
+            "relevanceNote": "Asset management & AI"
+          }
+        ],
+        "relevantSectors": [
+          "financials"
+        ],
+        "topicPriorities": {
+          "fintech": 0.9,
+          "banking regulation": 0.8,
+          "cryptocurrency": 0.7,
+          "payment innovation": 0.7,
+          "risk management": 0.6
+        },
+        "arxivCategories": [
+          "q-fin.CP",
+          "q-fin.ST",
+          "cs.AI",
+          "cs.CR"
+        ],
+        "trendCategories": [
+          "finance",
+          "crypto",
+          "regulation"
+        ],
+        "suggestedNotificationTier": "active",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 2.0,
+          "maValuationThreshold": 5000
+        },
+        "industryContext": "A financial services executive focused on AI-driven risk management, payment innovation, regulatory compliance, market dynamics, and the competitive landscape of traditional finance versus fintech disruptors.",
+        "roleContextSuggestions": [
+          "CFO",
+          "Chief Risk Officer",
+          "Head of Digital Banking",
+          "VP Compliance"
+        ],
+        "expertiseIndicators": [
+          "financial markets",
+          "regulatory compliance",
+          "payment systems",
+          "risk modeling"
+        ]
+      }
+    },
+    {
+      "id": "healthcare",
+      "name": "Healthcare & Life Sciences",
+      "icon": "heart.text.square",
+      "description": "Pharma, biotech, medical devices, digital health",
+      "keywords": [
+        "healthcare",
+        "pharmaceuticals",
+        "biotech",
+        "medical devices",
+        "digital health",
+        "clinical trials"
+      ],
+      "displayOrder": 3,
+      "subSectors": [
+        {
+          "id": "health-pharma",
+          "name": "Pharmaceuticals",
+          "description": "Drug development and pharmaceutical industry",
+          "keywords": [
+            "pharma",
+            "drug development",
+            "FDA",
+            "clinical trials"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "health-biotech",
+          "name": "Biotechnology",
+          "description": "Biotech research and development",
+          "keywords": [
+            "biotech",
+            "gene therapy",
+            "CRISPR",
+            "biologics"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "health-devices",
+          "name": "Medical Devices",
+          "description": "Medical device innovation and regulation",
+          "keywords": [
+            "medical devices",
+            "diagnostics",
+            "surgical robotics",
+            "wearables"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "health-digital",
+          "name": "Digital Health",
+          "description": "Telemedicine and health technology",
+          "keywords": [
+            "digital health",
+            "telemedicine",
+            "health AI",
+            "EHR"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "health-research",
+          "name": "Clinical Research",
+          "description": "Clinical trials and research methodology",
+          "keywords": [
+            "clinical research",
+            "trials",
+            "FDA approval",
+            "peer review"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "health",
+          "science"
+        ],
+        "prioritizedSources": [
+          "STAT News",
+          "Endpoints News",
+          "BioPharma Dive",
+          "Fierce Biotech"
+        ],
+        "keyTerms": [
+          "AI diagnostics",
+          "drug discovery",
+          "FDA",
+          "biotech",
+          "digital health",
+          "clinical trials"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^IXIC",
+            "name": "NASDAQ Composite",
+            "relevanceNote": "Biotech-heavy index"
+          },
+          {
+            "symbol": "XBI",
+            "name": "SPDR S&P Biotech ETF",
+            "relevanceNote": "Biotech sector"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "UNH",
+            "name": "UnitedHealth",
+            "relevanceNote": "Healthcare services leader"
+          },
+          {
+            "symbol": "JNJ",
+            "name": "Johnson & Johnson",
+            "relevanceNote": "Pharma & medical devices"
+          },
+          {
+            "symbol": "LLY",
+            "name": "Eli Lilly",
+            "relevanceNote": "Pharma innovation"
+          },
+          {
+            "symbol": "PFE",
+            "name": "Pfizer",
+            "relevanceNote": "Vaccines & pharma"
+          },
+          {
+            "symbol": "ABBV",
+            "name": "AbbVie",
+            "relevanceNote": "Biopharmaceuticals"
+          },
+          {
+            "symbol": "TMO",
+            "name": "Thermo Fisher",
+            "relevanceNote": "Life sciences tools"
+          },
+          {
+            "symbol": "ISRG",
+            "name": "Intuitive Surgical",
+            "relevanceNote": "Robotic surgery"
+          },
+          {
+            "symbol": "VEEV",
+            "name": "Veeva Systems",
+            "relevanceNote": "Life sciences cloud"
+          },
+          {
+            "symbol": "TDOC",
+            "name": "Teladoc",
+            "relevanceNote": "Telehealth platform"
+          },
+          {
+            "symbol": "DOCS",
+            "name": "Doximity",
+            "relevanceNote": "Digital health network"
+          }
+        ],
+        "relevantSectors": [
+          "healthcare"
+        ],
+        "topicPriorities": {
+          "AI diagnostics": 0.9,
+          "drug discovery": 0.8,
+          "digital health": 0.7,
+          "FDA regulation": 0.7,
+          "biotech": 0.6
+        },
+        "arxivCategories": [
+          "cs.AI",
+          "q-bio.QM",
+          "cs.LG",
+          "stat.ML"
+        ],
+        "trendCategories": [
+          "healthcare",
+          "biotech",
+          "AI"
+        ],
+        "suggestedNotificationTier": "standard",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 3.0,
+          "maValuationThreshold": 2000
+        },
+        "industryContext": "A healthcare and life sciences executive focused on AI-driven diagnostics, drug discovery, regulatory compliance, digital health platforms, and the intersection of technology with patient outcomes.",
+        "roleContextSuggestions": [
+          "CEO",
+          "Chief Medical Officer",
+          "VP R&D",
+          "Head of Digital Health"
+        ],
+        "expertiseIndicators": [
+          "clinical research",
+          "FDA regulation",
+          "health informatics",
+          "biotech"
+        ]
+      }
+    },
+    {
+      "id": "energy",
+      "name": "Energy & Sustainability",
+      "icon": "bolt.fill",
+      "description": "Renewable energy, oil & gas, utilities, CleanTech",
+      "keywords": [
+        "energy",
+        "renewable",
+        "solar",
+        "wind",
+        "oil",
+        "gas",
+        "utilities",
+        "cleantech",
+        "carbon"
+      ],
+      "displayOrder": 4,
+      "subSectors": [
+        {
+          "id": "energy-renewable",
+          "name": "Renewable Energy",
+          "description": "Solar, wind, and alternative energy",
+          "keywords": [
+            "solar",
+            "wind",
+            "renewable",
+            "green energy"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "energy-oilgas",
+          "name": "Oil & Gas",
+          "description": "Petroleum and natural gas industry",
+          "keywords": [
+            "oil",
+            "gas",
+            "petroleum",
+            "drilling",
+            "refining"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "energy-utilities",
+          "name": "Utilities",
+          "description": "Electric, water, and gas utilities",
+          "keywords": [
+            "utilities",
+            "electric grid",
+            "water",
+            "distribution"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "energy-cleantech",
+          "name": "CleanTech",
+          "description": "Clean technology and innovation",
+          "keywords": [
+            "cleantech",
+            "energy storage",
+            "batteries",
+            "hydrogen"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "energy-carbon",
+          "name": "Carbon Technology",
+          "description": "Carbon capture, credits, and markets",
+          "keywords": [
+            "carbon capture",
+            "carbon credits",
+            "emissions",
+            "net zero"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "business",
+          "science"
+        ],
+        "prioritizedSources": [
+          "Greentech Media",
+          "Energy Monitor",
+          "Utility Dive",
+          "OilPrice.com"
+        ],
+        "keyTerms": [
+          "renewable energy",
+          "solar",
+          "wind",
+          "carbon capture",
+          "energy transition",
+          "grid modernization"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^GSPC",
+            "name": "S&P 500",
+            "relevanceNote": "Broad market context"
+          },
+          {
+            "symbol": "XLE",
+            "name": "Energy Select SPDR",
+            "relevanceNote": "Energy sector"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "XOM",
+            "name": "ExxonMobil",
+            "relevanceNote": "Oil & gas major"
+          },
+          {
+            "symbol": "NEE",
+            "name": "NextEra Energy",
+            "relevanceNote": "Renewables leader"
+          },
+          {
+            "symbol": "ENPH",
+            "name": "Enphase Energy",
+            "relevanceNote": "Solar technology"
+          },
+          {
+            "symbol": "FSLR",
+            "name": "First Solar",
+            "relevanceNote": "Solar manufacturing"
+          },
+          {
+            "symbol": "OXY",
+            "name": "Occidental",
+            "relevanceNote": "Carbon capture"
+          }
+        ],
+        "relevantSectors": [
+          "energy"
+        ],
+        "topicPriorities": {
+          "renewable energy": 0.9,
+          "energy transition": 0.8,
+          "carbon capture": 0.7,
+          "grid modernization": 0.6,
+          "oil markets": 0.5
+        },
+        "arxivCategories": [
+          "cs.AI",
+          "physics.ao-ph",
+          "cs.SY"
+        ],
+        "trendCategories": [
+          "energy",
+          "sustainability",
+          "climate"
+        ],
+        "suggestedNotificationTier": "standard",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 3.0,
+          "maValuationThreshold": 3000
+        },
+        "industryContext": "An energy and sustainability executive focused on the energy transition, renewable deployment, grid modernization, carbon technology, and the intersection of AI with energy management.",
+        "roleContextSuggestions": [
+          "CEO",
+          "Chief Sustainability Officer",
+          "VP Operations",
+          "Head of Energy Trading"
+        ],
+        "expertiseIndicators": [
+          "energy markets",
+          "renewables",
+          "grid operations",
+          "sustainability"
+        ]
+      }
+    },
+    {
+      "id": "manufacturing",
+      "name": "Manufacturing & Industrial",
+      "icon": "gearshape.2",
+      "description": "Automotive, aerospace, semiconductors, automation, robotics",
+      "keywords": [
+        "manufacturing",
+        "industrial",
+        "automotive",
+        "semiconductors",
+        "automation",
+        "robotics",
+        "supply chain"
+      ],
+      "displayOrder": 5,
+      "subSectors": [
+        {
+          "id": "mfg-auto",
+          "name": "Automotive",
+          "description": "Vehicle manufacturing and EV transition",
+          "keywords": [
+            "automotive",
+            "EV",
+            "electric vehicles",
+            "autonomous driving"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "mfg-aero",
+          "name": "Aerospace Components",
+          "description": "Aerospace manufacturing and supply",
+          "keywords": [
+            "aerospace",
+            "aviation",
+            "components",
+            "propulsion"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "mfg-semi",
+          "name": "Semiconductors",
+          "description": "Chip design and fabrication",
+          "keywords": [
+            "semiconductors",
+            "chips",
+            "fabrication",
+            "EDA"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "mfg-automation",
+          "name": "Industrial Automation",
+          "description": "Factory automation and Industry 4.0",
+          "keywords": [
+            "automation",
+            "Industry 4.0",
+            "IIoT",
+            "smart factory"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "mfg-robotics",
+          "name": "Robotics",
+          "description": "Industrial and collaborative robotics",
+          "keywords": [
+            "robotics",
+            "cobots",
+            "warehouse automation",
+            "AMR"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "business",
+          "technology"
+        ],
+        "prioritizedSources": [
+          "IndustryWeek",
+          "Manufacturing Dive",
+          "Semiconductor Engineering"
+        ],
+        "keyTerms": [
+          "automation",
+          "robotics",
+          "semiconductors",
+          "EV manufacturing",
+          "supply chain",
+          "Industry 4.0"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^DJI",
+            "name": "Dow Jones Industrial",
+            "relevanceNote": "Industrial bellwether"
+          },
+          {
+            "symbol": "XLI",
+            "name": "Industrial Select SPDR",
+            "relevanceNote": "Industrial sector"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "CAT",
+            "name": "Caterpillar",
+            "relevanceNote": "Heavy equipment"
+          },
+          {
+            "symbol": "DE",
+            "name": "Deere & Co",
+            "relevanceNote": "Automation leader"
+          },
+          {
+            "symbol": "HON",
+            "name": "Honeywell",
+            "relevanceNote": "Industrial automation"
+          },
+          {
+            "symbol": "ABB",
+            "name": "ABB",
+            "relevanceNote": "Robotics & automation"
+          },
+          {
+            "symbol": "ROK",
+            "name": "Rockwell Automation",
+            "relevanceNote": "Factory automation"
+          }
+        ],
+        "relevantSectors": [
+          "industrials"
+        ],
+        "topicPriorities": {
+          "industrial automation": 0.9,
+          "semiconductors": 0.8,
+          "robotics": 0.7,
+          "supply chain": 0.7,
+          "EV manufacturing": 0.6
+        },
+        "arxivCategories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.SY",
+          "cs.CE"
+        ],
+        "trendCategories": [
+          "manufacturing",
+          "robotics",
+          "supply chain"
+        ],
+        "suggestedNotificationTier": "standard",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 2.0,
+          "maValuationThreshold": 2000
+        },
+        "industryContext": "A manufacturing and industrial executive focused on automation, robotics, semiconductor supply chains, Industry 4.0 adoption, and the intersection of AI with industrial operations.",
+        "roleContextSuggestions": [
+          "COO",
+          "VP Manufacturing",
+          "Chief Operations Officer",
+          "Head of Supply Chain"
+        ],
+        "expertiseIndicators": [
+          "lean manufacturing",
+          "automation",
+          "supply chain management",
+          "semiconductor processes"
+        ]
+      }
+    },
+    {
+      "id": "retail",
+      "name": "Retail & Consumer",
+      "icon": "cart",
+      "description": "E-commerce, consumer brands, supply chain, retail tech",
+      "keywords": [
+        "retail",
+        "e-commerce",
+        "consumer",
+        "brands",
+        "supply chain",
+        "D2C"
+      ],
+      "displayOrder": 6,
+      "subSectors": [
+        {
+          "id": "retail-ecom",
+          "name": "E-Commerce",
+          "description": "Online retail and marketplaces",
+          "keywords": [
+            "e-commerce",
+            "online retail",
+            "marketplace",
+            "fulfillment"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "retail-brands",
+          "name": "Consumer Brands",
+          "description": "CPG and consumer brand strategy",
+          "keywords": [
+            "consumer brands",
+            "CPG",
+            "brand strategy",
+            "FMCG"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "retail-supply",
+          "name": "Supply Chain",
+          "description": "Retail logistics and supply chain",
+          "keywords": [
+            "supply chain",
+            "logistics",
+            "fulfillment",
+            "last mile"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "retail-tech",
+          "name": "Retail Technology",
+          "description": "POS, analytics, and retail innovation",
+          "keywords": [
+            "retail tech",
+            "POS",
+            "analytics",
+            "personalization"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "retail-d2c",
+          "name": "D2C",
+          "description": "Direct-to-consumer brands and channels",
+          "keywords": [
+            "D2C",
+            "direct to consumer",
+            "subscription",
+            "membership"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "business",
+          "technology"
+        ],
+        "prioritizedSources": [
+          "Retail Dive",
+          "Modern Retail",
+          "Business of Fashion"
+        ],
+        "keyTerms": [
+          "e-commerce",
+          "consumer trends",
+          "retail innovation",
+          "supply chain",
+          "omnichannel"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^GSPC",
+            "name": "S&P 500",
+            "relevanceNote": "Broad market"
+          },
+          {
+            "symbol": "XLY",
+            "name": "Consumer Discretionary SPDR",
+            "relevanceNote": "Consumer sector"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "AMZN",
+            "name": "Amazon",
+            "relevanceNote": "E-commerce leader"
+          },
+          {
+            "symbol": "WMT",
+            "name": "Walmart",
+            "relevanceNote": "Omnichannel retail"
+          },
+          {
+            "symbol": "COST",
+            "name": "Costco",
+            "relevanceNote": "Membership retail"
+          },
+          {
+            "symbol": "SHOP",
+            "name": "Shopify",
+            "relevanceNote": "E-commerce platform"
+          },
+          {
+            "symbol": "NKE",
+            "name": "Nike",
+            "relevanceNote": "D2C transformation"
+          }
+        ],
+        "relevantSectors": [
+          "consumer-discretionary"
+        ],
+        "topicPriorities": {
+          "e-commerce": 0.9,
+          "consumer trends": 0.8,
+          "retail technology": 0.7,
+          "supply chain": 0.6,
+          "D2C": 0.6
+        },
+        "arxivCategories": [
+          "cs.AI",
+          "cs.IR",
+          "cs.CL"
+        ],
+        "trendCategories": [
+          "retail",
+          "consumer",
+          "e-commerce"
+        ],
+        "suggestedNotificationTier": "standard",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 3.0,
+          "maValuationThreshold": 1000
+        },
+        "industryContext": "A retail and consumer executive focused on e-commerce evolution, omnichannel strategy, consumer behavior trends, supply chain optimization, and AI-powered personalization.",
+        "roleContextSuggestions": [
+          "CEO",
+          "CMO",
+          "Chief Digital Officer",
+          "VP E-Commerce"
+        ],
+        "expertiseIndicators": [
+          "consumer behavior",
+          "retail operations",
+          "e-commerce",
+          "brand strategy"
+        ]
+      }
+    },
+    {
+      "id": "media",
+      "name": "Media & Entertainment",
+      "icon": "play.rectangle",
+      "description": "Streaming, gaming, publishing, ad tech, content",
+      "keywords": [
+        "media",
+        "entertainment",
+        "streaming",
+        "gaming",
+        "publishing",
+        "advertising"
+      ],
+      "displayOrder": 7,
+      "subSectors": [
+        {
+          "id": "media-streaming",
+          "name": "Streaming",
+          "description": "Video and audio streaming platforms",
+          "keywords": [
+            "streaming",
+            "OTT",
+            "content delivery",
+            "subscription"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "media-gaming",
+          "name": "Gaming",
+          "description": "Video games and interactive entertainment",
+          "keywords": [
+            "gaming",
+            "esports",
+            "game development",
+            "metaverse"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "media-publishing",
+          "name": "Publishing",
+          "description": "Digital and print publishing",
+          "keywords": [
+            "publishing",
+            "digital media",
+            "journalism",
+            "content"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "media-adtech",
+          "name": "Advertising Technology",
+          "description": "Programmatic and digital advertising",
+          "keywords": [
+            "ad tech",
+            "programmatic",
+            "digital advertising",
+            "attribution"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "media-creation",
+          "name": "Content Creation",
+          "description": "Creator economy and tools",
+          "keywords": [
+            "content creation",
+            "creator economy",
+            "UGC",
+            "influencer"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "entertainment",
+          "technology"
+        ],
+        "prioritizedSources": [
+          "The Verge",
+          "Variety",
+          "The Information",
+          "Digiday"
+        ],
+        "keyTerms": [
+          "streaming",
+          "gaming",
+          "ad tech",
+          "creator economy",
+          "content",
+          "AI media"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^IXIC",
+            "name": "NASDAQ Composite",
+            "relevanceNote": "Tech-heavy media"
+          },
+          {
+            "symbol": "XLC",
+            "name": "Communication Services SPDR",
+            "relevanceNote": "Media sector"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "DIS",
+            "name": "Walt Disney",
+            "relevanceNote": "Streaming & entertainment"
+          },
+          {
+            "symbol": "NFLX",
+            "name": "Netflix",
+            "relevanceNote": "Streaming leader"
+          },
+          {
+            "symbol": "GOOGL",
+            "name": "Alphabet",
+            "relevanceNote": "YouTube & ad tech"
+          },
+          {
+            "symbol": "RBLX",
+            "name": "Roblox",
+            "relevanceNote": "Gaming & metaverse"
+          },
+          {
+            "symbol": "SPOT",
+            "name": "Spotify",
+            "relevanceNote": "Audio streaming"
+          }
+        ],
+        "relevantSectors": [
+          "communication-services"
+        ],
+        "topicPriorities": {
+          "streaming": 0.9,
+          "gaming": 0.8,
+          "ad tech": 0.7,
+          "creator economy": 0.6,
+          "AI content": 0.6
+        },
+        "arxivCategories": [
+          "cs.AI",
+          "cs.MM",
+          "cs.CL",
+          "cs.CV"
+        ],
+        "trendCategories": [
+          "media",
+          "entertainment",
+          "gaming"
+        ],
+        "suggestedNotificationTier": "active",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 3.0,
+          "maValuationThreshold": 1000
+        },
+        "industryContext": "A media and entertainment executive focused on streaming economics, gaming trends, advertising technology evolution, creator economy, and AI's impact on content production and distribution.",
+        "roleContextSuggestions": [
+          "Chief Content Officer",
+          "VP Digital",
+          "Head of Streaming",
+          "CMO"
+        ],
+        "expertiseIndicators": [
+          "content strategy",
+          "streaming platforms",
+          "digital advertising",
+          "gaming"
+        ]
+      }
+    },
+    {
+      "id": "telecom",
+      "name": "Telecommunications",
+      "icon": "antenna.radiowaves.left.and.right",
+      "description": "Wireless, broadband, network infrastructure, 5G/6G",
+      "keywords": [
+        "telecommunications",
+        "5G",
+        "broadband",
+        "wireless",
+        "network infrastructure",
+        "satellite"
+      ],
+      "displayOrder": 8,
+      "subSectors": [
+        {
+          "id": "tel-wireless",
+          "name": "Wireless Networks",
+          "description": "Mobile and wireless services",
+          "keywords": [
+            "wireless",
+            "5G",
+            "mobile",
+            "spectrum"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "tel-broadband",
+          "name": "Broadband",
+          "description": "Fixed broadband and fiber",
+          "keywords": [
+            "broadband",
+            "fiber",
+            "ISP",
+            "connectivity"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "tel-infra",
+          "name": "Network Infrastructure",
+          "description": "Towers, equipment, and edge computing",
+          "keywords": [
+            "infrastructure",
+            "towers",
+            "edge computing",
+            "equipment"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "tel-5g6g",
+          "name": "5G/6G",
+          "description": "Next-generation wireless technology",
+          "keywords": [
+            "5G",
+            "6G",
+            "mmWave",
+            "network slicing"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "tel-satellite",
+          "name": "Satellite",
+          "description": "Satellite communications and LEO",
+          "keywords": [
+            "satellite",
+            "LEO",
+            "Starlink",
+            "space communications"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "technology",
+          "business"
+        ],
+        "prioritizedSources": [
+          "Light Reading",
+          "Fierce Telecom",
+          "RCR Wireless"
+        ],
+        "keyTerms": [
+          "5G",
+          "6G",
+          "broadband",
+          "network infrastructure",
+          "satellite",
+          "spectrum"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^GSPC",
+            "name": "S&P 500",
+            "relevanceNote": "Broad market"
+          },
+          {
+            "symbol": "XLC",
+            "name": "Communication Services SPDR",
+            "relevanceNote": "Telecom sector"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "T",
+            "name": "AT&T",
+            "relevanceNote": "US telecom major"
+          },
+          {
+            "symbol": "VZ",
+            "name": "Verizon",
+            "relevanceNote": "US telecom major"
+          },
+          {
+            "symbol": "TMUS",
+            "name": "T-Mobile",
+            "relevanceNote": "5G leader"
+          },
+          {
+            "symbol": "AMT",
+            "name": "American Tower",
+            "relevanceNote": "Tower infrastructure"
+          },
+          {
+            "symbol": "CCI",
+            "name": "Crown Castle",
+            "relevanceNote": "Small cell & fiber"
+          }
+        ],
+        "relevantSectors": [
+          "communication-services"
+        ],
+        "topicPriorities": {
+          "5G deployment": 0.9,
+          "network infrastructure": 0.8,
+          "satellite communications": 0.7,
+          "spectrum policy": 0.6,
+          "edge computing": 0.6
+        },
+        "arxivCategories": [
+          "cs.NI",
+          "cs.AI",
+          "cs.DC"
+        ],
+        "trendCategories": [
+          "telecom",
+          "5G",
+          "infrastructure"
+        ],
+        "suggestedNotificationTier": "standard",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 2.0,
+          "maValuationThreshold": 5000
+        },
+        "industryContext": "A telecommunications executive focused on 5G/6G deployment, network infrastructure investment, spectrum strategy, satellite communications, and the convergence of telecom with edge computing and AI.",
+        "roleContextSuggestions": [
+          "CTO",
+          "VP Network Engineering",
+          "Chief Strategy Officer",
+          "Head of Infrastructure"
+        ],
+        "expertiseIndicators": [
+          "network architecture",
+          "5G technology",
+          "spectrum management",
+          "edge computing"
+        ]
+      }
+    },
+    {
+      "id": "transportation",
+      "name": "Transportation & Logistics",
+      "icon": "car",
+      "description": "Autonomous vehicles, shipping, aviation, mobility",
+      "keywords": [
+        "transportation",
+        "logistics",
+        "autonomous vehicles",
+        "shipping",
+        "aviation",
+        "mobility"
+      ],
+      "displayOrder": 9,
+      "subSectors": [
+        {
+          "id": "trans-av",
+          "name": "Autonomous Vehicles",
+          "description": "Self-driving car and truck technology",
+          "keywords": [
+            "autonomous",
+            "self-driving",
+            "ADAS",
+            "lidar"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "trans-shipping",
+          "name": "Shipping",
+          "description": "Freight, maritime, and package delivery",
+          "keywords": [
+            "shipping",
+            "freight",
+            "maritime",
+            "package delivery"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "trans-aviation",
+          "name": "Aviation",
+          "description": "Airlines, airports, and air cargo",
+          "keywords": [
+            "aviation",
+            "airlines",
+            "air cargo",
+            "airports"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "trans-mobility",
+          "name": "Mobility Services",
+          "description": "Ride-sharing, micro-mobility, MaaS",
+          "keywords": [
+            "mobility",
+            "ride-sharing",
+            "micro-mobility",
+            "MaaS"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "trans-supply",
+          "name": "Supply Chain",
+          "description": "End-to-end supply chain management",
+          "keywords": [
+            "supply chain",
+            "warehouse",
+            "inventory",
+            "fulfillment"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "business",
+          "technology"
+        ],
+        "prioritizedSources": [
+          "FreightWaves",
+          "The Loadstar",
+          "FlightGlobal"
+        ],
+        "keyTerms": [
+          "autonomous vehicles",
+          "logistics",
+          "supply chain",
+          "aviation",
+          "EV transport",
+          "last mile"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^DJI",
+            "name": "Dow Jones Industrial",
+            "relevanceNote": "Transport bellwether"
+          },
+          {
+            "symbol": "XLI",
+            "name": "Industrial Select SPDR",
+            "relevanceNote": "Industrial sector"
+          },
+          {
+            "symbol": "IYT",
+            "name": "iShares Transport ETF",
+            "relevanceNote": "Transport sector"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "UPS",
+            "name": "UPS",
+            "relevanceNote": "Package delivery"
+          },
+          {
+            "symbol": "FDX",
+            "name": "FedEx",
+            "relevanceNote": "Freight & delivery"
+          },
+          {
+            "symbol": "UBER",
+            "name": "Uber",
+            "relevanceNote": "Ride-hailing & delivery"
+          },
+          {
+            "symbol": "DAL",
+            "name": "Delta Airlines",
+            "relevanceNote": "Major airline"
+          },
+          {
+            "symbol": "TSLA",
+            "name": "Tesla",
+            "relevanceNote": "EV & autonomous"
+          }
+        ],
+        "relevantSectors": [
+          "industrials",
+          "transportation"
+        ],
+        "topicPriorities": {
+          "autonomous vehicles": 0.9,
+          "logistics technology": 0.8,
+          "aviation": 0.7,
+          "supply chain": 0.7,
+          "EV transport": 0.6
+        },
+        "arxivCategories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.SY"
+        ],
+        "trendCategories": [
+          "transportation",
+          "logistics",
+          "autonomous"
+        ],
+        "suggestedNotificationTier": "standard",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 3.0,
+          "maValuationThreshold": 2000
+        },
+        "industryContext": "A transportation and logistics executive focused on autonomous vehicle development, supply chain optimization, aviation industry dynamics, and the intersection of AI with fleet management and logistics operations.",
+        "roleContextSuggestions": [
+          "COO",
+          "VP Logistics",
+          "Chief Supply Chain Officer",
+          "Head of Fleet"
+        ],
+        "expertiseIndicators": [
+          "supply chain",
+          "fleet management",
+          "autonomous systems",
+          "logistics operations"
+        ]
+      }
+    },
+    {
+      "id": "agriculture",
+      "name": "Agriculture & Food Technology",
+      "icon": "leaf",
+      "description": "Precision agriculture, food processing, AgriTech",
+      "keywords": [
+        "agriculture",
+        "food technology",
+        "precision agriculture",
+        "AgriTech",
+        "vertical farming"
+      ],
+      "displayOrder": 10,
+      "subSectors": [
+        {
+          "id": "ag-precision",
+          "name": "Precision Agriculture",
+          "description": "Data-driven farming technology",
+          "keywords": [
+            "precision agriculture",
+            "drones",
+            "IoT farming",
+            "GPS agriculture"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "ag-food",
+          "name": "Food Processing",
+          "description": "Food manufacturing and safety",
+          "keywords": [
+            "food processing",
+            "food safety",
+            "manufacturing",
+            "packaging"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "ag-agritech",
+          "name": "AgriTech",
+          "description": "Agricultural technology startups and innovation",
+          "keywords": [
+            "AgriTech",
+            "crop science",
+            "ag startup",
+            "biotechnology"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "ag-sustain",
+          "name": "Sustainability",
+          "description": "Sustainable farming and food systems",
+          "keywords": [
+            "sustainable agriculture",
+            "organic",
+            "regenerative",
+            "soil health"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "ag-vertical",
+          "name": "Vertical Farming",
+          "description": "Indoor and controlled environment agriculture",
+          "keywords": [
+            "vertical farming",
+            "indoor farming",
+            "hydroponics",
+            "controlled environment"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "science",
+          "business"
+        ],
+        "prioritizedSources": [
+          "AgFunder News",
+          "Precision Ag",
+          "Food Dive"
+        ],
+        "keyTerms": [
+          "precision agriculture",
+          "AgriTech",
+          "food technology",
+          "sustainable farming",
+          "vertical farming"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^GSPC",
+            "name": "S&P 500",
+            "relevanceNote": "Broad market"
+          },
+          {
+            "symbol": "DBA",
+            "name": "Invesco DB Agriculture",
+            "relevanceNote": "Ag commodities"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "DE",
+            "name": "Deere & Co",
+            "relevanceNote": "Ag technology leader"
+          },
+          {
+            "symbol": "ADM",
+            "name": "Archer-Daniels-Midland",
+            "relevanceNote": "Ag processing"
+          },
+          {
+            "symbol": "CTVA",
+            "name": "Corteva",
+            "relevanceNote": "Crop science"
+          },
+          {
+            "symbol": "FMC",
+            "name": "FMC Corporation",
+            "relevanceNote": "Ag chemicals"
+          },
+          {
+            "symbol": "AGFY",
+            "name": "Agrify",
+            "relevanceNote": "Vertical farming tech"
+          }
+        ],
+        "relevantSectors": [
+          "agriculture"
+        ],
+        "topicPriorities": {
+          "precision agriculture": 0.9,
+          "food technology": 0.8,
+          "AgriTech": 0.7,
+          "sustainable farming": 0.6,
+          "vertical farming": 0.6
+        },
+        "arxivCategories": [
+          "cs.AI",
+          "q-bio.QM",
+          "cs.CV"
+        ],
+        "trendCategories": [
+          "agriculture",
+          "food",
+          "sustainability"
+        ],
+        "suggestedNotificationTier": "minimal",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 3.0,
+          "maValuationThreshold": 500
+        },
+        "industryContext": "An agriculture and food technology executive focused on precision agriculture adoption, food supply chain innovation, sustainable farming practices, and the application of AI and IoT to agricultural operations.",
+        "roleContextSuggestions": [
+          "CEO",
+          "VP Operations",
+          "Chief Innovation Officer",
+          "Head of AgriTech"
+        ],
+        "expertiseIndicators": [
+          "agricultural science",
+          "food supply chain",
+          "precision farming",
+          "sustainability"
+        ]
+      }
+    },
+    {
+      "id": "education",
+      "name": "Education & EdTech",
+      "icon": "book",
+      "description": "Higher ed, K-12, corporate training, learning platforms",
+      "keywords": [
+        "education",
+        "EdTech",
+        "learning",
+        "training",
+        "higher education",
+        "K-12"
+      ],
+      "displayOrder": 11,
+      "subSectors": [
+        {
+          "id": "edu-higher",
+          "name": "Higher Education",
+          "description": "Universities and graduate programs",
+          "keywords": [
+            "higher education",
+            "university",
+            "research",
+            "admissions"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "edu-k12",
+          "name": "K-12",
+          "description": "Primary and secondary education",
+          "keywords": [
+            "K-12",
+            "school",
+            "curriculum",
+            "assessment"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "edu-corporate",
+          "name": "Corporate Training",
+          "description": "Enterprise learning and development",
+          "keywords": [
+            "corporate training",
+            "L&D",
+            "upskilling",
+            "professional development"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "edu-platforms",
+          "name": "Learning Platforms",
+          "description": "LMS, MOOC, and learning technology",
+          "keywords": [
+            "LMS",
+            "MOOC",
+            "online learning",
+            "adaptive learning"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "edu-credential",
+          "name": "Credentialing",
+          "description": "Certification and credential verification",
+          "keywords": [
+            "credentials",
+            "certification",
+            "micro-credentials",
+            "blockchain credentials"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "education",
+          "technology"
+        ],
+        "prioritizedSources": [
+          "EdSurge",
+          "Inside Higher Ed",
+          "The Chronicle"
+        ],
+        "keyTerms": [
+          "EdTech",
+          "online learning",
+          "AI education",
+          "adaptive learning",
+          "credentialing"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^IXIC",
+            "name": "NASDAQ Composite",
+            "relevanceNote": "EdTech listings"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "CHGG",
+            "name": "Chegg",
+            "relevanceNote": "Student services"
+          },
+          {
+            "symbol": "DUOL",
+            "name": "Duolingo",
+            "relevanceNote": "AI-powered learning"
+          },
+          {
+            "symbol": "COUR",
+            "name": "Coursera",
+            "relevanceNote": "Online education"
+          },
+          {
+            "symbol": "LRN",
+            "name": "Stride",
+            "relevanceNote": "K-12 online"
+          },
+          {
+            "symbol": "TWOU",
+            "name": "2U",
+            "relevanceNote": "Higher ed platform"
+          }
+        ],
+        "relevantSectors": [
+          "education"
+        ],
+        "topicPriorities": {
+          "EdTech": 0.9,
+          "AI in education": 0.8,
+          "online learning": 0.7,
+          "credentialing": 0.6,
+          "corporate training": 0.6
+        },
+        "arxivCategories": [
+          "cs.AI",
+          "cs.CY",
+          "cs.CL"
+        ],
+        "trendCategories": [
+          "education",
+          "EdTech",
+          "AI"
+        ],
+        "suggestedNotificationTier": "minimal",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 3.0,
+          "maValuationThreshold": 500
+        },
+        "industryContext": "An education and EdTech executive focused on AI-powered learning, online education scaling, corporate training transformation, credentialing innovation, and the intersection of technology with educational outcomes.",
+        "roleContextSuggestions": [
+          "Chief Learning Officer",
+          "VP Product",
+          "Head of EdTech",
+          "Dean of Digital"
+        ],
+        "expertiseIndicators": [
+          "learning science",
+          "educational technology",
+          "curriculum design",
+          "assessment"
+        ]
+      }
+    },
+    {
+      "id": "government",
+      "name": "Government & Public Sector",
+      "icon": "building.columns",
+      "description": "Defense tech, intelligence, civic tech, regulatory tech",
+      "keywords": [
+        "government",
+        "defense",
+        "public sector",
+        "civic technology",
+        "regulatory",
+        "policy"
+      ],
+      "displayOrder": 12,
+      "subSectors": [
+        {
+          "id": "gov-defense",
+          "name": "Defense Technology",
+          "description": "Military technology and modernization",
+          "keywords": [
+            "defense technology",
+            "military",
+            "DoD",
+            "defense contracts"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "gov-intel",
+          "name": "Intelligence",
+          "description": "Intelligence community and SIGINT",
+          "keywords": [
+            "intelligence",
+            "SIGINT",
+            "OSINT",
+            "intelligence community"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "gov-civic",
+          "name": "Civic Technology",
+          "description": "Technology for government services",
+          "keywords": [
+            "civic tech",
+            "digital government",
+            "e-government",
+            "smart cities"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "gov-regtech",
+          "name": "Regulatory Technology",
+          "description": "Compliance automation and RegTech",
+          "keywords": [
+            "RegTech",
+            "compliance",
+            "regulatory automation",
+            "policy tech"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "gov-policy",
+          "name": "Policy",
+          "description": "Technology policy and governance",
+          "keywords": [
+            "tech policy",
+            "AI governance",
+            "digital regulation",
+            "privacy law"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "politics",
+          "technology"
+        ],
+        "prioritizedSources": [
+          "Defense One",
+          "FedScoop",
+          "Government Technology"
+        ],
+        "keyTerms": [
+          "defense technology",
+          "government AI",
+          "civic technology",
+          "regulatory compliance",
+          "federal procurement"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^GSPC",
+            "name": "S&P 500",
+            "relevanceNote": "Broad market"
+          },
+          {
+            "symbol": "^DJI",
+            "name": "Dow Jones Industrial",
+            "relevanceNote": "Blue-chip defense"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "PLTR",
+            "name": "Palantir",
+            "relevanceNote": "Government AI analytics"
+          },
+          {
+            "symbol": "LMT",
+            "name": "Lockheed Martin",
+            "relevanceNote": "Defense prime"
+          },
+          {
+            "symbol": "RTX",
+            "name": "RTX",
+            "relevanceNote": "Aerospace & defense"
+          },
+          {
+            "symbol": "BAH",
+            "name": "Booz Allen Hamilton",
+            "relevanceNote": "Government consulting"
+          },
+          {
+            "symbol": "LDOS",
+            "name": "Leidos",
+            "relevanceNote": "IT services for gov"
+          }
+        ],
+        "relevantSectors": [
+          "defense",
+          "government"
+        ],
+        "topicPriorities": {
+          "defense technology": 0.9,
+          "government AI": 0.8,
+          "civic technology": 0.7,
+          "regulatory compliance": 0.6,
+          "federal procurement": 0.5
+        },
+        "arxivCategories": [
+          "cs.AI",
+          "cs.CR",
+          "cs.CY"
+        ],
+        "trendCategories": [
+          "defense",
+          "government",
+          "policy"
+        ],
+        "suggestedNotificationTier": "minimal",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 2.0,
+          "maValuationThreshold": 1000
+        },
+        "industryContext": "A government and public sector executive focused on defense technology modernization, AI adoption in government, civic technology innovation, and the regulatory landscape shaping technology policy.",
+        "roleContextSuggestions": [
+          "CTO",
+          "Chief Digital Officer",
+          "Director of Technology",
+          "VP Government Relations"
+        ],
+        "expertiseIndicators": [
+          "federal procurement",
+          "defense systems",
+          "regulatory compliance",
+          "civic technology"
+        ]
+      }
+    },
+    {
+      "id": "real-estate",
+      "name": "Real Estate & PropTech",
+      "icon": "building.2",
+      "description": "Commercial, residential, PropTech, smart buildings",
+      "keywords": [
+        "real estate",
+        "PropTech",
+        "commercial real estate",
+        "smart buildings",
+        "construction tech"
+      ],
+      "displayOrder": 13,
+      "subSectors": [
+        {
+          "id": "re-commercial",
+          "name": "Commercial Real Estate",
+          "description": "Office, retail, and industrial properties",
+          "keywords": [
+            "commercial real estate",
+            "office",
+            "retail space",
+            "industrial"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "re-residential",
+          "name": "Residential",
+          "description": "Housing and residential development",
+          "keywords": [
+            "residential",
+            "housing",
+            "development",
+            "multifamily"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "re-proptech",
+          "name": "Property Technology",
+          "description": "PropTech platforms and innovation",
+          "keywords": [
+            "PropTech",
+            "property management",
+            "real estate tech",
+            "listings"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "re-smart",
+          "name": "Smart Buildings",
+          "description": "IoT and building automation",
+          "keywords": [
+            "smart buildings",
+            "IoT",
+            "building automation",
+            "energy management"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "re-contech",
+          "name": "Construction Tech",
+          "description": "Construction technology and innovation",
+          "keywords": [
+            "construction tech",
+            "BIM",
+            "3D printing",
+            "modular construction"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "business"
+        ],
+        "prioritizedSources": [
+          "The Real Deal",
+          "Bisnow",
+          "GlobeSt"
+        ],
+        "keyTerms": [
+          "PropTech",
+          "commercial real estate",
+          "smart buildings",
+          "construction technology",
+          "REIT"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^GSPC",
+            "name": "S&P 500",
+            "relevanceNote": "Broad market"
+          },
+          {
+            "symbol": "XLRE",
+            "name": "Real Estate Select SPDR",
+            "relevanceNote": "Real estate sector"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "PLD",
+            "name": "Prologis",
+            "relevanceNote": "Industrial REIT"
+          },
+          {
+            "symbol": "AMT",
+            "name": "American Tower",
+            "relevanceNote": "Tower REIT"
+          },
+          {
+            "symbol": "SPG",
+            "name": "Simon Property",
+            "relevanceNote": "Retail REIT"
+          },
+          {
+            "symbol": "EQIX",
+            "name": "Equinix",
+            "relevanceNote": "Data center REIT"
+          },
+          {
+            "symbol": "DLR",
+            "name": "Digital Realty",
+            "relevanceNote": "Data center REIT"
+          }
+        ],
+        "relevantSectors": [
+          "real-estate"
+        ],
+        "topicPriorities": {
+          "PropTech": 0.9,
+          "commercial real estate": 0.8,
+          "smart buildings": 0.7,
+          "construction technology": 0.6,
+          "REIT performance": 0.6
+        },
+        "arxivCategories": [
+          "cs.AI",
+          "cs.SY"
+        ],
+        "trendCategories": [
+          "real estate",
+          "PropTech",
+          "construction"
+        ],
+        "suggestedNotificationTier": "standard",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 2.0,
+          "maValuationThreshold": 1000
+        },
+        "industryContext": "A real estate and PropTech executive focused on property technology innovation, smart building technology, commercial real estate dynamics, construction technology, and the application of AI to property management and investment.",
+        "roleContextSuggestions": [
+          "CEO",
+          "Chief Investment Officer",
+          "VP Development",
+          "Head of PropTech"
+        ],
+        "expertiseIndicators": [
+          "real estate investment",
+          "property management",
+          "building technology",
+          "construction"
+        ]
+      }
+    },
+    {
+      "id": "legal",
+      "name": "Legal & RegTech",
+      "icon": "text.book.closed",
+      "description": "Legal tech, regulatory compliance, contract intelligence",
+      "keywords": [
+        "legal technology",
+        "RegTech",
+        "compliance",
+        "contract intelligence",
+        "IP management"
+      ],
+      "displayOrder": 14,
+      "subSectors": [
+        {
+          "id": "legal-tech",
+          "name": "Legal Technology",
+          "description": "Law firm technology and automation",
+          "keywords": [
+            "legal tech",
+            "law firm",
+            "e-discovery",
+            "legal AI"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "legal-compliance",
+          "name": "Regulatory Compliance",
+          "description": "Compliance management and reporting",
+          "keywords": [
+            "compliance",
+            "regulatory reporting",
+            "audit",
+            "governance"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "legal-contracts",
+          "name": "Contract Intelligence",
+          "description": "AI-powered contract analysis",
+          "keywords": [
+            "contract intelligence",
+            "CLM",
+            "contract analysis",
+            "NLP legal"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "legal-ip",
+          "name": "IP Management",
+          "description": "Intellectual property management",
+          "keywords": [
+            "IP management",
+            "patents",
+            "trademarks",
+            "IP portfolio"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "business",
+          "technology"
+        ],
+        "prioritizedSources": [
+          "Law.com",
+          "Above the Law",
+          "Legal Tech News"
+        ],
+        "keyTerms": [
+          "legal tech",
+          "RegTech",
+          "contract intelligence",
+          "AI legal",
+          "compliance automation"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^GSPC",
+            "name": "S&P 500",
+            "relevanceNote": "Broad market"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "LZ",
+            "name": "LegalZoom",
+            "relevanceNote": "Legal services platform"
+          }
+        ],
+        "relevantSectors": [
+          "legal"
+        ],
+        "topicPriorities": {
+          "legal technology": 0.9,
+          "regulatory compliance": 0.8,
+          "contract intelligence": 0.7,
+          "AI in legal": 0.7,
+          "IP management": 0.6
+        },
+        "arxivCategories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.CY"
+        ],
+        "trendCategories": [
+          "legal",
+          "compliance",
+          "AI"
+        ],
+        "suggestedNotificationTier": "minimal",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 3.0,
+          "maValuationThreshold": 500
+        },
+        "industryContext": "A legal and RegTech executive focused on AI-powered legal technology, regulatory compliance automation, contract intelligence, IP management, and the transformation of legal services through technology.",
+        "roleContextSuggestions": [
+          "General Counsel",
+          "Chief Compliance Officer",
+          "Head of Legal Tech",
+          "VP Legal Operations"
+        ],
+        "expertiseIndicators": [
+          "legal technology",
+          "regulatory compliance",
+          "contract management",
+          "IP law"
+        ]
+      }
+    },
+    {
+      "id": "aerospace",
+      "name": "Aerospace & Defense",
+      "icon": "airplane",
+      "description": "Space tech, defense systems, satellites, drones",
+      "keywords": [
+        "aerospace",
+        "defense",
+        "space technology",
+        "satellites",
+        "drones",
+        "space commerce"
+      ],
+      "displayOrder": 15,
+      "subSectors": [
+        {
+          "id": "aero-space",
+          "name": "Space Technology",
+          "description": "Launch vehicles and space infrastructure",
+          "keywords": [
+            "space technology",
+            "rockets",
+            "launch",
+            "space infrastructure"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "aero-defense",
+          "name": "Defense Systems",
+          "description": "Military aerospace and weapons systems",
+          "keywords": [
+            "defense systems",
+            "military aircraft",
+            "missiles",
+            "radar"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "aero-satellite",
+          "name": "Satellite Systems",
+          "description": "Communications and Earth observation satellites",
+          "keywords": [
+            "satellite",
+            "Earth observation",
+            "SAR",
+            "communications satellite"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "aero-drone",
+          "name": "Drone Technology",
+          "description": "Commercial and military drones",
+          "keywords": [
+            "drones",
+            "UAV",
+            "UAS",
+            "counter-UAS"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "aero-commerce",
+          "name": "Space Commerce",
+          "description": "Commercial space economy",
+          "keywords": [
+            "space commerce",
+            "space tourism",
+            "in-space manufacturing",
+            "lunar economy"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "science",
+          "technology"
+        ],
+        "prioritizedSources": [
+          "SpaceNews",
+          "Defense News",
+          "Aviation Week"
+        ],
+        "keyTerms": [
+          "space technology",
+          "defense systems",
+          "satellite",
+          "drones",
+          "space commerce",
+          "launch"
+        ],
+        "suggestedIndexes": [
+          {
+            "symbol": "^GSPC",
+            "name": "S&P 500",
+            "relevanceNote": "Broad market"
+          },
+          {
+            "symbol": "XAR",
+            "name": "SPDR S&P Aerospace & Defense",
+            "relevanceNote": "A&D sector"
+          },
+          {
+            "symbol": "ITA",
+            "name": "iShares U.S. Aerospace & Defense",
+            "relevanceNote": "A&D sector"
+          }
+        ],
+        "suggestedCompanies": [
+          {
+            "symbol": "BA",
+            "name": "Boeing",
+            "relevanceNote": "Aerospace major"
+          },
+          {
+            "symbol": "LMT",
+            "name": "Lockheed Martin",
+            "relevanceNote": "Defense prime"
+          },
+          {
+            "symbol": "RTX",
+            "name": "RTX",
+            "relevanceNote": "Aerospace & defense"
+          },
+          {
+            "symbol": "NOC",
+            "name": "Northrop Grumman",
+            "relevanceNote": "Defense & space"
+          },
+          {
+            "symbol": "RKLB",
+            "name": "Rocket Lab",
+            "relevanceNote": "Launch services"
+          }
+        ],
+        "relevantSectors": [
+          "aerospace-defense"
+        ],
+        "topicPriorities": {
+          "space technology": 0.9,
+          "defense systems": 0.8,
+          "satellite": 0.7,
+          "drones": 0.7,
+          "space commerce": 0.6
+        },
+        "arxivCategories": [
+          "cs.AI",
+          "cs.RO",
+          "astro-ph"
+        ],
+        "trendCategories": [
+          "aerospace",
+          "defense",
+          "space"
+        ],
+        "suggestedNotificationTier": "standard",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 2.0,
+          "maValuationThreshold": 2000
+        },
+        "industryContext": "An aerospace and defense executive focused on space technology innovation, defense system modernization, satellite constellation deployment, drone technology, and the emerging commercial space economy.",
+        "roleContextSuggestions": [
+          "CEO",
+          "VP Programs",
+          "Chief Engineer",
+          "Head of Space Division"
+        ],
+        "expertiseIndicators": [
+          "aerospace engineering",
+          "defense acquisition",
+          "space systems",
+          "satellite technology"
+        ]
+      }
+    },
+    {
+      "id": "ai-infrastructure",
+      "name": "AI Infrastructure",
+      "icon": "cpu",
+      "description": "Data centers, compute providers, GPU/TPU manufacturers, cloud AI services",
+      "keywords": [
+        "AI infrastructure",
+        "data centers",
+        "compute",
+        "GPUs",
+        "TPUs",
+        "inference engines"
+      ],
+      "displayOrder": 16,
+      "subSectors": [
+        {
+          "id": "ai-infra-compute",
+          "name": "Compute & Processors",
+          "description": "GPU, TPU, and custom silicon for AI workloads",
+          "keywords": [
+            "GPU",
+            "TPU",
+            "processors",
+            "semiconductor",
+            "inference"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "ai-infra-datacenter",
+          "name": "Data Centers & Infrastructure",
+          "description": "Physical and cloud infrastructure for AI deployment",
+          "keywords": [
+            "data center",
+            "infrastructure",
+            "cloud services",
+            "hosting"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "technology",
+          "business"
+        ],
+        "prioritizedSources": [
+          "TechCrunch",
+          "The Verge",
+          "AnandTech"
+        ],
+        "keyTerms": [
+          "AI infrastructure",
+          "data centers",
+          "compute",
+          "GPU",
+          "TPU"
+        ],
+        "suggestedIndexes": [],
+        "suggestedCompanies": [],
+        "relevantSectors": [
+          "technology",
+          "semiconductor"
+        ],
+        "topicPriorities": {
+          "AI infrastructure": 1.0,
+          "data centers": 0.9,
+          "GPU markets": 0.8
+        },
+        "arxivCategories": [
+          "cs.DC",
+          "cs.AR"
+        ],
+        "trendCategories": [
+          "AI",
+          "Infrastructure"
+        ],
+        "suggestedNotificationTier": "standard",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 3.0,
+          "maValuationThreshold": 500.0
+        },
+        "industryContext": "AI infrastructure encompasses the compute, storage, and networking systems required to train and deploy large AI models.",
+        "roleContextSuggestions": [
+          "CTO",
+          "VP Engineering",
+          "Infrastructure Lead"
+        ],
+        "expertiseIndicators": [
+          "GPUs",
+          "data centers",
+          "distributed systems",
+          "cloud computing"
+        ]
+      }
+    },
+    {
+      "id": "ai-applications",
+      "name": "AI Applications",
+      "icon": "app.badge",
+      "description": "Enterprise AI tools, consumer AI products, AI-powered SaaS solutions",
+      "keywords": [
+        "AI applications",
+        "enterprise AI",
+        "consumer AI",
+        "AI tools",
+        "generative AI"
+      ],
+      "displayOrder": 17,
+      "subSectors": [
+        {
+          "id": "ai-app-enterprise",
+          "name": "Enterprise AI",
+          "description": "AI solutions for business operations and productivity",
+          "keywords": [
+            "enterprise AI",
+            "business automation",
+            "workflow AI"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "ai-app-consumer",
+          "name": "Consumer AI",
+          "description": "AI products for consumer and prosumer markets",
+          "keywords": [
+            "consumer AI",
+            "generative AI",
+            "creative tools"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "technology",
+          "business"
+        ],
+        "prioritizedSources": [
+          "TechCrunch",
+          "Product Hunt",
+          "The Information"
+        ],
+        "keyTerms": [
+          "AI applications",
+          "generative AI",
+          "enterprise tools",
+          "ChatGPT"
+        ],
+        "suggestedIndexes": [],
+        "suggestedCompanies": [],
+        "relevantSectors": [
+          "technology",
+          "software"
+        ],
+        "topicPriorities": {
+          "AI applications": 1.0,
+          "generative AI": 0.9,
+          "business automation": 0.8
+        },
+        "arxivCategories": [
+          "cs.AI",
+          "cs.CL"
+        ],
+        "trendCategories": [
+          "AI",
+          "Enterprise",
+          "Startups"
+        ],
+        "suggestedNotificationTier": "standard",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 3.0,
+          "maValuationThreshold": 100.0
+        },
+        "industryContext": "AI applications layer encompasses software products and services that leverage AI to solve business and consumer problems.",
+        "roleContextSuggestions": [
+          "VP Product",
+          "Chief Innovation Officer",
+          "Product Manager"
+        ],
+        "expertiseIndicators": [
+          "product development",
+          "generative AI",
+          "SaaS",
+          "customer experience"
+        ]
+      }
+    },
+    {
+      "id": "semiconductors",
+      "name": "Semiconductors & Compute",
+      "icon": "cpu",
+      "description": "GPU manufacturers, custom silicon, semiconductor production",
+      "keywords": [
+        "semiconductors",
+        "GPUs",
+        "TPUs",
+        "custom silicon",
+        "chip design",
+        "fabrication"
+      ],
+      "displayOrder": 18,
+      "subSectors": [
+        {
+          "id": "semi-gpu",
+          "name": "GPU & Accelerators",
+          "description": "Graphics processors and AI accelerators",
+          "keywords": [
+            "GPU",
+            "accelerator",
+            "CUDA",
+            "graphics",
+            "AI chips"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "semi-design",
+          "name": "Chip Design & Fabrication",
+          "description": "Semiconductor design and manufacturing",
+          "keywords": [
+            "chip design",
+            "fabrication",
+            "process node",
+            "TSMC",
+            "Samsung Foundry"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "technology",
+          "business"
+        ],
+        "prioritizedSources": [
+          "AnandTech",
+          "Tom's Hardware",
+          "CNET"
+        ],
+        "keyTerms": [
+          "semiconductors",
+          "GPUs",
+          "custom silicon",
+          "chip design",
+          "process node"
+        ],
+        "suggestedIndexes": [],
+        "suggestedCompanies": [],
+        "relevantSectors": [
+          "technology",
+          "manufacturing"
+        ],
+        "topicPriorities": {
+          "semiconductors": 1.0,
+          "GPU market": 0.9,
+          "AI chips": 0.9,
+          "fabrication": 0.8
+        },
+        "arxivCategories": [
+          "cs.AR",
+          "physics.app-ph"
+        ],
+        "trendCategories": [
+          "Technology",
+          "Hardware",
+          "AI"
+        ],
+        "suggestedNotificationTier": "standard",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 3.0,
+          "maValuationThreshold": 500.0
+        },
+        "industryContext": "Semiconductors and compute encompasses chip design, manufacturing, and the hardware that powers modern AI systems.",
+        "roleContextSuggestions": [
+          "CTO",
+          "VP Engineering",
+          "Hardware Lead"
+        ],
+        "expertiseIndicators": [
+          "chip design",
+          "fabrication",
+          "GPU",
+          "performance optimization"
+        ]
+      }
+    },
+    {
+      "id": "cybersecurity-ai",
+      "name": "Cybersecurity & AI Security",
+      "icon": "lock.shield",
+      "description": "AI-powered security, threat detection, security compliance and AI safety",
+      "keywords": [
+        "cybersecurity",
+        "AI security",
+        "threat detection",
+        "AI safety",
+        "adversarial attacks"
+      ],
+      "displayOrder": 19,
+      "subSectors": [
+        {
+          "id": "sec-ai-threat",
+          "name": "AI-Powered Threat Detection",
+          "description": "Security solutions leveraging AI and ML",
+          "keywords": [
+            "threat detection",
+            "anomaly detection",
+            "network security",
+            "SIEM"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "sec-ai-safety",
+          "name": "AI Safety & Compliance",
+          "description": "Security, ethics, and compliance for AI systems",
+          "keywords": [
+            "AI safety",
+            "adversarial attacks",
+            "compliance",
+            "regulation",
+            "ethical AI"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "technology",
+          "business"
+        ],
+        "prioritizedSources": [
+          "Dark Reading",
+          "CSO Online",
+          "TechCrunch"
+        ],
+        "keyTerms": [
+          "cybersecurity",
+          "AI security",
+          "threat detection",
+          "adversarial attacks"
+        ],
+        "suggestedIndexes": [],
+        "suggestedCompanies": [],
+        "relevantSectors": [
+          "technology",
+          "financial-services"
+        ],
+        "topicPriorities": {
+          "cybersecurity": 1.0,
+          "AI safety": 0.9,
+          "threat detection": 0.8
+        },
+        "arxivCategories": [
+          "cs.CR",
+          "cs.AI"
+        ],
+        "trendCategories": [
+          "Security",
+          "AI",
+          "Compliance"
+        ],
+        "suggestedNotificationTier": "active",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 2.5,
+          "maValuationThreshold": 200.0
+        },
+        "industryContext": "Cybersecurity and AI security focuses on protecting systems from threats and ensuring the safe and ethical deployment of AI technologies.",
+        "roleContextSuggestions": [
+          "CISO",
+          "Security Officer",
+          "Compliance Officer"
+        ],
+        "expertiseIndicators": [
+          "threat detection",
+          "incident response",
+          "regulation",
+          "AI ethics"
+        ]
+      }
+    },
+    {
+      "id": "cloud-data",
+      "name": "Cloud & Data Platforms",
+      "icon": "cloud",
+      "description": "Cloud AI services, data warehouses, analytics platforms, ML ops platforms",
+      "keywords": [
+        "cloud services",
+        "data platforms",
+        "AI services",
+        "data warehouse",
+        "analytics",
+        "MLOps"
+      ],
+      "displayOrder": 20,
+      "subSectors": [
+        {
+          "id": "cloud-ai-services",
+          "name": "Cloud AI Services",
+          "description": "Cloud-hosted AI and ML services",
+          "keywords": [
+            "cloud AI",
+            "serverless",
+            "managed ML",
+            "API services"
+          ],
+          "defaultWeight": 1.0
+        },
+        {
+          "id": "cloud-data-analytics",
+          "name": "Data & Analytics Platforms",
+          "description": "Data warehouses, lakes, and analytics infrastructure",
+          "keywords": [
+            "data warehouse",
+            "data lake",
+            "analytics",
+            "BI",
+            "data pipeline"
+          ],
+          "defaultWeight": 1.0
+        }
+      ],
+      "preset": {
+        "defaultNewsCategories": [
+          "technology",
+          "business"
+        ],
+        "prioritizedSources": [
+          "TechCrunch",
+          "The Information",
+          "VentureBeat"
+        ],
+        "keyTerms": [
+          "cloud services",
+          "data platforms",
+          "AI services",
+          "data warehouse",
+          "analytics"
+        ],
+        "suggestedIndexes": [],
+        "suggestedCompanies": [],
+        "relevantSectors": [
+          "technology",
+          "financial-services"
+        ],
+        "topicPriorities": {
+          "cloud AI services": 1.0,
+          "data platforms": 0.9,
+          "analytics": 0.8
+        },
+        "arxivCategories": [
+          "cs.DC",
+          "cs.DB"
+        ],
+        "trendCategories": [
+          "Cloud",
+          "Data",
+          "AI"
+        ],
+        "suggestedNotificationTier": "standard",
+        "breakingNewsThresholds": {
+          "marketMovementThreshold": 3.0,
+          "maValuationThreshold": 300.0
+        },
+        "industryContext": "Cloud and data platforms provide the infrastructure, tools, and services for data management, analytics, and AI deployment at scale.",
+        "roleContextSuggestions": [
+          "VP Data",
+          "Data Officer",
+          "Analytics Lead"
+        ],
+        "expertiseIndicators": [
+          "data architecture",
+          "cloud infrastructure",
+          "analytics",
+          "data governance"
+        ]
+      }
+    }
+  ],
+  "crossSectorTags": [
+    {
+      "id": "ai-ethics",
+      "name": "AI Ethics & Governance",
+      "description": "Responsible AI, bias, fairness, and AI regulation",
+      "relevantSectors": [
+        "technology",
+        "healthcare",
+        "financial-services",
+        "government",
+        "legal",
+        "education"
+      ],
+      "keywords": [
+        "AI ethics",
+        "responsible AI",
+        "AI bias",
+        "AI governance",
+        "AI regulation"
+      ]
+    },
+    {
+      "id": "data-privacy",
+      "name": "Data Privacy & Security",
+      "description": "GDPR, CCPA, data protection, and cybersecurity",
+      "relevantSectors": [
+        "technology",
+        "healthcare",
+        "financial-services",
+        "legal",
+        "government",
+        "retail"
+      ],
+      "keywords": [
+        "data privacy",
+        "GDPR",
+        "CCPA",
+        "data protection",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "sustainability-esg",
+      "name": "Sustainability & ESG",
+      "description": "Environmental, social, and governance metrics",
+      "relevantSectors": [
+        "energy",
+        "manufacturing",
+        "financial-services",
+        "agriculture",
+        "real-estate"
+      ],
+      "keywords": [
+        "sustainability",
+        "ESG",
+        "environmental",
+        "social governance",
+        "climate"
+      ]
+    },
+    {
+      "id": "digital-transformation",
+      "name": "Digital Transformation",
+      "description": "Legacy modernization and digital adoption at scale",
+      "relevantSectors": [
+        "technology",
+        "financial-services",
+        "healthcare",
+        "manufacturing",
+        "retail",
+        "government"
+      ],
+      "keywords": [
+        "digital transformation",
+        "modernization",
+        "digital adoption",
+        "cloud migration"
+      ]
+    },
+    {
+      "id": "emerging-markets",
+      "name": "Emerging Markets",
+      "description": "Developing economies and new market opportunities",
+      "relevantSectors": [
+        "financial-services",
+        "retail",
+        "telecom",
+        "agriculture",
+        "energy"
+      ],
+      "keywords": [
+        "emerging markets",
+        "developing economies",
+        "market entry",
+        "global expansion"
+      ]
+    },
+    {
+      "id": "startup-ecosystem",
+      "name": "Startup Ecosystem",
+      "description": "VC funding, incubators, and emerging companies",
+      "relevantSectors": [
+        "technology",
+        "financial-services",
+        "healthcare",
+        "education"
+      ],
+      "keywords": [
+        "startups",
+        "venture capital",
+        "funding",
+        "incubators",
+        "seed stage"
+      ]
+    }
+  ]
+}
